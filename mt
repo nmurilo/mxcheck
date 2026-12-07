@@ -17,7 +17,7 @@ usage()
 }
 
 dkim_check() {
-   common_selector_list="selector1 selector2 s1 s2 google mimecast1 mimecast2"
+   common_selector_list="selector1 selector2 s1 s2 google mimecast1 mimecast2 default k1 k2 mte1 mte2"
    line=""
    f=0
    for i in $common_selector_list; do 
